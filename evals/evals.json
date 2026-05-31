@@ -1,0 +1,23 @@
+{
+  "skill_name": "LearnForge",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I'm an intermediate digital IC design engineer. I have the 'Static Timing Analysis for Nanometer Designs' textbook (by J. Bhasker). I want to master STA thoroughly for job interviews at chip design companies. I have about 1 hour per day to study. I prefer example-first learning. Can you transform this textbook into a personalized learning system for me?",
+      "expected_output": "A complete personalized learning system for STA with: learner profile, knowledge importance ranking with EDA industry relevance, personalized learning path, concept cards for critical STA concepts, learning acceleration layer, daily/weekly study plan, practice exercises, knowledge graph, bilingual glossary (English/Chinese), and EDA-specific phases including OpenROAD mapping, research paper bridge, and project-based learning path.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "I'm a beginner to computer architecture, learning from 'Computer Organization and Design' (Patterson & Hennessy). My goal is to pass my university exam in 8 weeks. I have 2 hours per day and learn best with theory first, then examples. Create a personalized companion guide for this textbook.",
+      "expected_output": "A complete personalized learning system with: learner profile (beginner, exam-focused), knowledge importance ranking weighted toward exam relevance, personalized learning path in dependency order (not textbook order), concept cards for critical concepts, learning acceleration layer, 8-week study plan with weekly milestones, practice exercises at graduated difficulty, knowledge graph showing concept dependencies.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "I want to learn the OpenROAD flow from scratch. I have some background in digital design but I'm new to physical design EDA tools. My goal is to eventually contribute to OpenROAD source code and do research in ML-guided placement optimization. I can spend 10 hours per week. I want a complete roadmap from textbook knowledge to research capability.",
+      "expected_output": "A comprehensive EDA learning system with: learner profile (intermediate digital design, beginner physical design, research goal), full EDA Learning Mode activated, OpenROAD knowledge mapping, source code reading roadmap, experiment generation for OpenROAD tools, research paper bridge for placement/optimization, research gap discovery, literature roadmap, project-based learning path (Level 1-5), EDA mastery roadmap from textbook knowledge to publication capability, conference awareness for DAC/ICCAD/ISPD.",
+      "files": []
+    }
+  ]
+}
